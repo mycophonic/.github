@@ -1,0 +1,10 @@
+description: "Organization profile and the community health files every Mycophonic repository inherits: issue and PR templates, contributing (DCO + signed commits), security policy, code of conduct."
+topics:
+  - code-of-conduct
+  - community-health-files
+  - contributing-guidelines
+  - dco
+  - issue-templates
+  - organization-profile
+  - pull-request-template
+  - security-policy
